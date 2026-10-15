@@ -1,16 +1,28 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ivmosexiv-ix/ivmosexiv-ix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <sub>✦ A LONG TIME AGO IN A TERMINAL FAR, FAR AWAY... ✦</sub>
 
-Here are some ideas to get you started:
+  <h1><code>~/ivmosexiv-ix</code></h1>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=1200&color=7EE787&center=true&vCenter=true&width=460&lines=%24+whoami;%24+cat+about.txt" alt="Terminal typing animation" />
+
+</div>
+
+---
+
+```console
+$ whoami
+tech geek. problem solver. professional rabbit hole explorer.
+
+$ cat about.txt
+i like computers, weird problems, and figuring out
+why things do what they do.
+
+$ _
+```
+
+---
+
+<div align="center">
+  <sub>✦ MAY THE SOURCE BE WITH YOU ✦</sub>
+</div>
