@@ -12,11 +12,10 @@
 
 ```console
 $ whoami
-tech geek. problem solver. professional rabbit hole explorer.
+Tech geek. Problem solver. Professional rabbit hole explorer.
 
 $ cat about.txt
-i like computers, weird problems, and figuring out
-why things do what they do.
+I like computers, weird problems, and figuring out why things do what they do.
 
 $ _
 ```
