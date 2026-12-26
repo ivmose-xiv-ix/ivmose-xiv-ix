@@ -2,7 +2,7 @@
 
   <sub>✦ A LONG TIME AGO IN A TERMINAL FAR, FAR AWAY... ✦</sub>
 
-  <h1><code>~/ivmosexiv-ix</code></h1>
+  <h1><code>~/ivmose-xiv-ix</code></h1>
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=1200&color=7EE787&center=true&vCenter=true&width=460&lines=%24+whoami;%24+cat+about.txt" alt="Terminal typing animation" />
 
